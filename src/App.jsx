@@ -1,13 +1,11 @@
-import { useState } from 'react'
-
-import './App.css'
+import Timer from "./components/Timer.jsx"
 
 function App() {
 
   return (
-    <>
-    
-    </>
+    <div className='container'>
+      <Timer />
+    </div>
   )
 }
 
